@@ -9,7 +9,7 @@
 
 | No. |Numpy CAPI (v1.22.1)|HPy CAPI|HPy Universal|Benchmarks|
 | :-- |:--|:--|:--|:--|
-| - |0.00%|0.25%|0.58%|_Average_|
+| - |Baseline|0.25%|0.58%|_Average_|
 | 1 |49.373`μs`|116.583`μs` `136.13%`|115.117`μs` `133.16%`|bench_ufunc_strides.AVX_UFunc_log.time_log(4, 'f')|
 | 2 |481.552`μs`|1.108`ms` `130.05%`|1.086`ms` `125.55%`|bench_ufunc_strides.Unary.time_ufunc(<ufunc 'log2'>, 1, 1, 'f')|
 | 3 |432.868`μs`|896.196`μs` `107.04%`|454.304`μs` `4.95%`|bench_ufunc_strides.Unary.time_ufunc(<ufunc 'exp'>, 2, 1, 'f')|

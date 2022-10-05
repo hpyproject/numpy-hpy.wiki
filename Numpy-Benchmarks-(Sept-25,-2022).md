@@ -3,7 +3,7 @@
 * OS: Linux 5.19.0-76051900-generic
 * RAM: 16GB
 * Python: 3.8.5 (patched with [`gh-60074: add new stable API function PyType_FromMetaclass`](https://github.com/python/cpython/pull/93012))
-* HPy: 0.0.4
+* HPy: 0.0.4+
 
 # Results
 

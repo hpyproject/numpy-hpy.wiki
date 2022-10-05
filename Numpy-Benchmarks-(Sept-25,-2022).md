@@ -6,9 +6,10 @@
 * HPy: 0.0.4
 
 # Results
-| No. |benchmarks|cpython-capi-1.22.1|cpython-hpy-capi|cpython-hpy-universal|
+
+| No. |Benchmarks|Numpy CAPI (v1.22.1)|HPy CAPI|HPy Universal|
 | :-- |:--|:--|:--|:--|
-| - |average|0.00%|0.25%|0.58%|
+| - |_Average_|0.00%|0.25%|0.58%|
 | 1 |bench_ufunc_strides.AVX_UFunc_log.time_log(4, 'f')|49.373`μs`|116.583`μs` `136.13%`|115.117`μs` `133.16%`|
 | 2 |bench_ufunc_strides.Unary.time_ufunc(<ufunc 'log2'>, 1, 1, 'f')|481.552`μs`|1.108`ms` `130.05%`|1.086`ms` `125.55%`|
 | 3 |bench_ufunc_strides.Unary.time_ufunc(<ufunc 'exp'>, 2, 1, 'f')|432.868`μs`|896.196`μs` `107.04%`|454.304`μs` `4.95%`|

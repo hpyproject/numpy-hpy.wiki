@@ -7,7 +7,7 @@
 
 # Results
 
-| No. |Numpy CAPI (v1.22.1)|HPy CAPI|HPy Universal|Benchmarks|
+| No. |Numpy CPython API (v1.22.1)|HPy CPython ABI|HPy Universal|Benchmarks|
 | :-- |:--|:--|:--|:--|
 | - |Baseline|0.25%|0.58%|_Average_|
 | 1 |49.373`μs`|116.583`μs` `136.13%`|115.117`μs` `133.16%`|bench_ufunc_strides.AVX_UFunc_log.time_log(4, 'f')|

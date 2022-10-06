@@ -4,7 +4,7 @@
 * RAM: 16GB
 * Python: 3.8.5 (patched with [`gh-60074: add new stable API function PyType_FromMetaclass`](https://github.com/python/cpython/pull/93012))
 * HPy: 0.0.4+
-
+* run `cd benchmarks; asv run --python=python3 -v -e` on the [`graal-team/hpy` branch](https://github.com/hpyproject/numpy-hpy/tree/graal-team/hpy)
 # Results
 
 | No. |Numpy CPython API (v1.22.1)|HPy CPython ABI|HPy Universal|Benchmarks|
